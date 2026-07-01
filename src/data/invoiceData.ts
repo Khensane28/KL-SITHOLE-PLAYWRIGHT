@@ -1,5 +1,5 @@
 export const invoiceData = {
-    clientName: 'Your Name Pty Ltd',
+    clientName: 'inspired',
     address: `123 Fake Street
 Johannesburg
 South Africa

@@ -1,7 +1,7 @@
 {
   "name": "playwrightinvoiceframework",
   "version": "1.0.0",
-  "description": "",
+  "description": "A scalable end-to-end test automation framework built with **Playwright + TypeScript**, using a structured architecture:",
   "main": "index.js",
   "scripts": {},
   "keywords": [],
@@ -11,5 +11,16 @@
   "devDependencies": {
     "@playwright/test": "^1.61.1",
     "@types/node": "^26.0.1"
-  }
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Khensane28/KL-SITHOLE-PLAYWRIGHT.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Khensane28/KL-SITHOLE-PLAYWRIGHT/issues"
+  },
+  "homepage": "https://github.com/Khensane28/KL-SITHOLE-PLAYWRIGHT#readme"
 }
